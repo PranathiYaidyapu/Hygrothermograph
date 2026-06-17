@@ -32,7 +32,3 @@ Hygrothermograph is an IoT-based environmental monitoring system designed to mea
 - Alert notifications
 - Historical trend analysis
 - Mobile application support
-
-## Author
-
-Pranathi Yaidyapu
